@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f8f5e9;
+    color: #1a291e;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Custom scrollbar for clean media platform feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f5e9;
+}
+::-webkit-scrollbar-thumb {
+  background: #9dc08b;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3a7d44;
+}
+
+@media (min-width: 1024px) {
+  .feed-column-scroll {
+    max-height: calc(100vh - 15rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
