@@ -1,6 +1,7 @@
 # MCConnect — Micro-Community Video, India GPS Map & Creator Studio
 
 **MCConnect** is an anti-algorithm platform preserving India's grassroots micro-communities and regional folk heritage. It empowers folk storytellers, threshold kolam artists, urban sketchers, and niche hobbyists to share their craft without mainstream algorithmic distortion.
+Discover local art guilds on an interactive India GPS map, honor creators with "Interested" badges, rate performances, or launch and manage your own guild in Community Studio.
 
 ## Color System
 - **Warm Alabaster Cream (`#f8f5e9`)** — Distraction-free canvas
